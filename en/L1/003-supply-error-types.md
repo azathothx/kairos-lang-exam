@@ -1,11 +1,11 @@
 ---
-source_sha: 74cec067ee60
+source_sha: 8e201e1531f2
 id: L1-003
 title: L1-003
 form: concept
 visibility: public
 spec_refs: ["§3.8（external・供給契約）", "ADR-45", "ADR-46"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: spec-line
 difficulty: 1
 ---

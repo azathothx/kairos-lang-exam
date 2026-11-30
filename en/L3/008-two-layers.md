@@ -1,11 +1,11 @@
 ---
-source_sha: a50683650cdd
+source_sha: e9c549f45dac
 id: L3-008
 title: L3-008
 form: concept
 visibility: public
 spec_refs: ["§2.1（二層構造）", "§3.1（premise）"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: spec-line
 difficulty: 1
 ---

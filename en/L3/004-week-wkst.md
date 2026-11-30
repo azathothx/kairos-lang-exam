@@ -1,11 +1,11 @@
 ---
-source_sha: c9389e851655
+source_sha: 3188cb9ec2ba
 id: L3-004
 title: L3-004
 form: output-prediction
 visibility: public
 spec_refs: ["§3.6（week と wkst）", "reference/within.md"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: impl
 difficulty: 2
 ---

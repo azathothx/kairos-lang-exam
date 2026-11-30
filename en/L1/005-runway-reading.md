@@ -1,11 +1,11 @@
 ---
-source_sha: 4b1dc65ccea3
+source_sha: 49e7b8fe8f3f
 id: L1-005
 title: L1-005
 form: concept
 visibility: public
 spec_refs: ["§4.10（被覆サマリ・残走路）", "ADR-37"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: spec-line
 difficulty: 1
 ---

@@ -4,7 +4,7 @@ title: L1-002
 form: output-prediction
 visibility: public
 spec_refs: ["§3.8（空テーブル）", "ADR-45", "reference/table-literal.md"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: impl
 difficulty: 2
 ---

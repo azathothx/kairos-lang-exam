@@ -4,7 +4,7 @@ title: L3-013
 form: output-prediction
 visibility: public
 spec_refs: ["§4.5（結合子）", "reference/combinators.md"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: impl
 difficulty: 2
 ---

@@ -1,11 +1,11 @@
 ---
-source_sha: 88727907d18c
+source_sha: 77a572d3b5e6
 id: L1-008
 title: L1-008
 form: concept
 visibility: public
 spec_refs: ["§7.7", "§7.8（発報層との分業）"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: spec-line
 difficulty: 1
 ---

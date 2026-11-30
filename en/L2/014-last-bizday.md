@@ -1,11 +1,11 @@
 ---
-source_sha: 5c93ac1649f2
+source_sha: 521763cca9f1
 id: L2-014
 title: L2-014
 form: composition
 visibility: public
 spec_refs: ["§4.4（roll）", "§7.1"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: impl
 difficulty: 1
 ---

@@ -1,11 +1,11 @@
 ---
-source_sha: 41ea29ad5202
+source_sha: 03dec2c30be0
 id: L1-011
 title: L1-011
 form: output-prediction
 visibility: public
 spec_refs: ["§4.10（評価註釈・輸送表）", "ADR-37 判断 4"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: impl
 difficulty: 3
 ---

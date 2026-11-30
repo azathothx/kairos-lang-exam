@@ -1,11 +1,11 @@
 ---
-source_sha: 2644feb55300
+source_sha: 9378d2a55896
 id: L2-009
 title: L2-009
 form: composition
 visibility: public
 spec_refs: ["§4.4（roll）", "reference/roll.md（匿名軸）"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: impl
 difficulty: 2
 ---

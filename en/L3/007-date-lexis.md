@@ -1,11 +1,11 @@
 ---
-source_sha: 8b106977cc6e
+source_sha: 6a716d9196ee
 id: L3-007
 title: L3-007
 form: concept
 visibility: public
 spec_refs: ["§5.5（字句・日付リテラル）", "ADR-43"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: spec-line
 difficulty: 1
 ---

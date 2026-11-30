@@ -1,11 +1,11 @@
 ---
-source_sha: cc10c405b629
+source_sha: 03526f241032
 id: L2-013
 title: L2-013
 form: composition
 visibility: public
 spec_refs: ["§4.5（結合子）", "§4.3（nth）", "§3.5（束縛）", "§4.8（糖衣定義）"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: impl
 difficulty: 2
 ---

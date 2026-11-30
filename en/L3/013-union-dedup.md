@@ -1,11 +1,11 @@
 ---
-source_sha: 8d4ca0f1d2ea
+source_sha: b92fd7b9ce10
 id: L3-013
 title: L3-013
 form: output-prediction
 visibility: public
 spec_refs: ["§4.5（結合子）", "reference/combinators.md"]
-spec_head: v1.1.1
+spec_head: v1.1.2
 verified: impl
 difficulty: 2
 ---
