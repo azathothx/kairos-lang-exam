@@ -1,5 +1,5 @@
 ---
-source_sha: ad3b575dc6fc
+source_sha: 613b06463607
 ---
 
 # Kairos Language Exam — Study Materials and Sample Questions
@@ -49,6 +49,8 @@ Every question cites the relevant § of the language specification. For executab
 can be reproduced as is with the
 [reference implementation](https://github.com/azathothx/kairos-lang)
 (run the `# eval:` range with `--tz Asia/Tokyo` and the output matches the expected output. The CLI defaults to the machine's time zone, so always pass it outside Japan).
+
+Some questions have a figure in the explanation. The figures all use one notation; [How to read the figures](figures.md) explains what the colors and shapes mean.
 
 ## Textbooks
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 284" width="680" role="img" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<title>L3-011</title>
+<rect width="680" height="284" fill="#FFFFFF"/>
+<text x="324.2857142857143" y="40" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="12" fill="#2C2C2A" text-anchor="middle">08-10</text>
+<text x="324.2857142857143" y="56" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">Mon</text>
+<text x="372.8571428571429" y="40" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="12" fill="#2C2C2A" text-anchor="middle">08-11</text>
+<text x="372.8571428571429" y="56" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">Tue</text>
+<text x="421.42857142857144" y="40" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="12" fill="#2C2C2A" text-anchor="middle">08-12</text>
+<text x="421.42857142857144" y="56" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">Wed</text>
+<text x="470" y="40" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="12" fill="#2C2C2A" text-anchor="middle">08-13</text>
+<text x="470" y="56" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">Thu</text>
+<text x="518.5714285714286" y="40" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="12" fill="#2C2C2A" text-anchor="middle">08-14</text>
+<text x="518.5714285714286" y="56" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">Fri</text>
+<text x="567.1428571428571" y="40" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="12" fill="#2C2C2A" text-anchor="middle">08-15</text>
+<text x="567.1428571428571" y="56" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">Sat</text>
+<text x="615.7142857142858" y="40" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="12" fill="#2C2C2A" text-anchor="middle">08-16</text>
+<text x="615.7142857142858" y="56" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">Sun</text>
+<text x="40" y="89" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="13" fill="#2C2C2A">everyDay</text>
+<rect x="305" y="74" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="353.57142857142856" y="74" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="402.1428571428571" y="74" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="450.7142857142857" y="74" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="499.2857142857143" y="74" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="547.8571428571429" y="74" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="596.4285714285714" y="74" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<text x="40" y="129" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="13" fill="#2C2C2A">satSun</text>
+<rect x="547.8571428571429" y="114" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="596.4285714285714" y="114" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<text x="40" y="169" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="13" fill="#2C2C2A">holidays</text>
+<rect x="353.57142857142856" y="154" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<text x="40" y="209" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="13" fill="#2C2C2A">satSun | holidays</text>
+<rect x="353.57142857142856" y="194" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="547.8571428571429" y="194" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<rect x="596.4285714285714" y="194" width="38.57142857142857" height="20" rx="4" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+<text x="40" y="249" font-family="ui-monospace,'DejaVu Sans Mono',monospace" font-size="13" fill="#2C2C2A">everyDay \ (satSun | holidays)</text>
+<rect x="305" y="234" width="38.57142857142857" height="20" rx="4" fill="#9FE1CB" stroke="#0F6E56" stroke-width="1"/>
+<rect x="402.1428571428571" y="234" width="38.57142857142857" height="20" rx="4" fill="#9FE1CB" stroke="#0F6E56" stroke-width="1"/>
+<rect x="450.7142857142857" y="234" width="38.57142857142857" height="20" rx="4" fill="#9FE1CB" stroke="#0F6E56" stroke-width="1"/>
+<rect x="499.2857142857143" y="234" width="38.57142857142857" height="20" rx="4" fill="#9FE1CB" stroke="#0F6E56" stroke-width="1"/>
+</svg>

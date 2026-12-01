@@ -1,5 +1,5 @@
 ---
-source_sha: 03dec2c30be0
+source_sha: 3273e182a87c
 id: L1-011
 title: L1-011
 form: output-prediction
@@ -44,8 +44,13 @@ dues |> shift(90, unit: day)
 that unknown interval too **as its image translated by +90 days** — of the image [2027-04-01, 2028-03-31), the part overlapping the evaluation range,
 [2028-01-01, 2028-03-31), runs alongside as an annotation. The meaning is "**firings in January–March 2028 might have come from contracts in the
 second half of 2027 that have not been obtained**". That no points come out, and that the reason none come out can be trusted, are
-different things — the latter is what the annotation carries. (d) does not come out because it is outside the evaluation range (the image of 2026 stays within 2026).
+different things — the latter is what the annotation carries. The input annotation [2027-01-01, 2028-01-01) also remains as it is
+(the annotation after shift is the union of the two, [2027-01-01, 2028-03-31)). (d) does not come out because it is outside the evaluation range (the image of 2026 stays within 2026).
 Verified by running impl (the version is the spec_head at the top).
+
+![Figure for L1-011. A number line from 2026 through 2028. Row 1 shows the coverage of dues (2026 and 2028) and the annotation over 2027 in between. Row 2 is after shift: the annotation extends to the end of March 2028. Inside the evaluation range (January to May 2028) there are no points, and the annotation overlaps it](../../assets/figures/L1-011-line.svg)
+
+For the notation, see [How to read the figures](../figures.md).
 
 ## Verification
 

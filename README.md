@@ -48,6 +48,8 @@ materials never redefine it.
 [リファレンス実装](https://github.com/azathothx/kairos-lang)で再現できる
 （`# eval:` の範囲を `--tz Asia/Tokyo` を付けて実行すると期待出力と一致する。CLI の既定は機械の tz なので、日本以外の環境では必ず付ける）。
 
+一部の問題は、解説に図を添えている。図はどれも同じ記法で、色と形の意味は [図の読み方](figures.md) にまとめた。
+
 ## 教本 / Textbook
 
 実行環境なしで試すなら [Playground](https://kairos-lang.org/playground/)——教本の「動かして読む」は

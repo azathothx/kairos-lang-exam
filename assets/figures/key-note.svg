@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36" width="120" role="img">
+<rect width="120" height="36" fill="#FFFFFF"/>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#BA7517" stroke-width="1.2"/></pattern></defs>
+<rect x="10" y="9" width="100" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/><rect x="10" y="9" width="100" height="18" rx="4" fill="url(#hatch)" opacity="0.55"/>
+</svg>

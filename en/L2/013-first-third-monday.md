@@ -1,5 +1,5 @@
 ---
-source_sha: 03526f241032
+source_sha: 2d1c454c4dd8
 id: L2-013
 title: L2-013
 form: composition
@@ -31,6 +31,10 @@ mondays = everyDay |> filter(d => weekday(d) == Mon)
 **composed with the union `|`** as the current canonical form. Binding the sequence of Mondays (`mondays = …`) and using it twice
 removes the duplication and reads better — bindings may be used to tidy an expression (§3.5 · §4.8. Except factoring out a subexpression that contains a lambda variable — the lambda variable of the caller is not visible from the right-hand side of a binding = ADR-53 · point-dependent values go in a binding with parameters). The second-and-fourth type
 (biweekly collection and the like) is written in the same shape. Verified by running impl (the version is the spec_head at the top).
+
+![Figure for L2-013. Calendars for September and October 2026. Mondays are gray; the first and third Mondays (September 7 and 21, October 5 and 19) are green](../../assets/figures/L2-013-months.svg)
+
+For the notation, see [How to read the figures](../figures.md).
 
 ## Verification
 

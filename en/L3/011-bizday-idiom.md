@@ -1,5 +1,5 @@
 ---
-source_sha: 8ae4a8849ecd
+source_sha: be03baf0ddb4
 id: L3-011
 title: L3-011
 form: output-prediction
@@ -39,6 +39,10 @@ Of the Mon–Fri days in the evaluation range, only Mountain Day (8/11 Tue) is i
 on the satSun side. This `everyDay \ (satSun | holidays)` is the basic form of business-day derivation, and in practice it is
 declared as the `nonWorking` of a calendar entity (§3.9 — at Grade 3 it is enough to be able to read the form).
 Verified by running impl (the version is the spec_head at the top).
+
+![Figure for L3-011. The seven days from August 10 to 16 side by side, in five rows from the top: everyDay, satSun, holidays, the union of satSun and holidays, and the answer expression. The answer row has four days: August 10, 12, 13 and 14](../../assets/figures/L3-011-bands.svg)
+
+For the notation, see [How to read the figures](../figures.md).
 
 ## Verification
 

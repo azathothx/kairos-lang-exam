@@ -39,6 +39,10 @@ satSun 側で抜ける。この `everyDay \ (satSun | holidays)` が営業日導
 カレンダー実体の `nonWorking` として宣言する（§3.9——3 級では形が読めれば足りる）。
 impl 実走検証済み（版は冒頭の spec_head）。
 
+![L3-011 の図。8 月 10 日から 16 日の 7 日を横に並べ、上から everyDay、satSun、holidays、satSun と holidays の和、答えの式の 5 行。答えの行は、8 月 10・12・13・14 日の 4 日](../assets/figures/L3-011-bands.svg)
+
+図の記法は、[図の読み方](../figures.md) を見る。
+
 ## 検証
 
 ```kairos
