@@ -1,5 +1,5 @@
 ---
-source_sha: fd4295b7d7e0
+source_sha: 85a73270e302
 ---
 
 # How to read the figures
@@ -44,6 +44,8 @@ The figures in the textbooks and the question sets all use one notation. This pa
 - A calendar whose weeks start on Monday.
 - Days in the sequence of the intermediate expression are gray; the days of the answer are green.
 - The key under the calendar pairs each color with its expression.
+- With three or more months, the calendar wraps to a new row every two months.
+- A figure with no intermediate expression has green only.
 
 ### Number line
 
