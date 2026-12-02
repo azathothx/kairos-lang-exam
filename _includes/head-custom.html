@@ -2,3 +2,11 @@
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/logo/kairos-mark.svg' | relative_url }}">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/logo/favicon-32.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/logo/apple-touch-icon.png' | relative_url }}">
+<!-- 解説と教本の図（assets/figures/）: 幅の狭い画面では縮めない。図の段落だけを、横に送れるようにする。
+     縮めると、図の中の字が読めない大きさになる（画面の幅 390 px で、13 px の字が 6.6 px）。2026-12-02 -->
+<style>
+  @media (max-width: 720px) {
+    .markdown-body p:has(> img[src*="assets/figures/"]) { overflow-x: auto; }
+    .markdown-body img[src*="assets/figures/"] { max-width: none; }
+  }
+</style>
