@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 384" width="680" role="img" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<title>L1-ch2</title>
+<rect width="680" height="384" fill="#FFFFFF"/>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#BA7517" stroke-width="1.2"/></pattern></defs>
+<line x1="276" y1="48" x2="276" y2="368" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="276" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">2026-01</text>
+<line x1="396.6666666666667" y1="48" x2="396.6666666666667" y2="368" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="396.6666666666667" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">2026-07</text>
+<line x1="519.3333333333334" y1="48" x2="519.3333333333334" y2="368" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="519.3333333333334" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">2027-01</text>
+<line x1="640" y1="48" x2="640" y2="368" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="640" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#5F5E5A" text-anchor="middle">2027-07</text>
+<text x="40" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" fill="#5F5E5A">sekkiA = [2026-02-04, 2026-05-05] covering: 2026..2026</text>
+<line x1="40" y1="92" x2="640" y2="92" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="40" y="119" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" fill="#2C2C2A">sekkiA</text>
+<line x1="276" y1="114" x2="640" y2="114" stroke="#B4B2A9" stroke-width="0.5"/>
+<rect x="276" y="105" width="243.33333333333337" height="18" rx="4" fill="none" stroke="#888780" stroke-width="1.2"/>
+<circle cx="298.6666666666667" cy="114" r="4.5" fill="#B4B2A9" stroke="#888780" stroke-width="1"/>
+<circle cx="358.6666666666667" cy="114" r="4.5" fill="#B4B2A9" stroke="#888780" stroke-width="1"/>
+<text x="40" y="159" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" fill="#2C2C2A">[2027-03-01] covering: ..</text>
+<line x1="276" y1="154" x2="640" y2="154" stroke="#B4B2A9" stroke-width="0.5"/>
+<circle cx="558.6666666666667" cy="154" r="4.5" fill="#B4B2A9" stroke="#888780" stroke-width="1"/>
+<text x="40" y="199" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" fill="#2C2C2A">roll(Following, on: sekkiA)</text>
+<line x1="276" y1="194" x2="640" y2="194" stroke="#B4B2A9" stroke-width="0.5"/>
+<rect x="519.3333333333334" y="185" width="100.66666666666663" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/><rect x="519.3333333333334" y="185" width="100.66666666666663" height="18" rx="4" fill="url(#hatch)" opacity="0.55"/>
+<text x="40" y="234" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" fill="#5F5E5A">sekkiB = [2026-02-04, 2026-05-05] covering: 2026-01-01..</text>
+<line x1="40" y1="242" x2="640" y2="242" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="40" y="269" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" fill="#2C2C2A">sekkiB</text>
+<line x1="276" y1="264" x2="640" y2="264" stroke="#B4B2A9" stroke-width="0.5"/>
+<path d="M 646 255 H 280 Q 276 255 276 259 V 269 Q 276 273 280 273 H 646" fill="none" stroke="#888780" stroke-width="1.2"/>
+<circle cx="298.6666666666667" cy="264" r="4.5" fill="#B4B2A9" stroke="#888780" stroke-width="1"/>
+<circle cx="358.6666666666667" cy="264" r="4.5" fill="#B4B2A9" stroke="#888780" stroke-width="1"/>
+<text x="40" y="309" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" fill="#2C2C2A">[2027-03-01] covering: ..</text>
+<line x1="276" y1="304" x2="640" y2="304" stroke="#B4B2A9" stroke-width="0.5"/>
+<circle cx="558.6666666666667" cy="304" r="4.5" fill="#B4B2A9" stroke="#888780" stroke-width="1"/>
+<text x="40" y="349" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" fill="#2C2C2A">roll(Following, on: sekkiB)</text>
+<line x1="276" y1="344" x2="640" y2="344" stroke="#B4B2A9" stroke-width="0.5"/>
+<rect x="519.3333333333334" y="64" width="100.66666666666663" height="304" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="569.6666666666667" y="59" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#2C2C2A" text-anchor="middle"># eval</text>
+</svg>

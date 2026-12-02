@@ -1,5 +1,5 @@
 ---
-source_sha: 85a73270e302
+source_sha: f01b14946ae0
 ---
 
 # How to read the figures
@@ -17,6 +17,7 @@ The figures in the textbooks and the question sets all use one notation. This pa
 | Mark | Meaning |
 |---|---|
 | ![A green band and a green dot](../assets/figures/key-answer.svg) | An element in the sequence of the answer expression |
+| ![A green outline with no fill](../assets/figures/key-answer2.svg) | The second answer, when two answers are laid over one calendar. A day in both answers is filled green with a thick outline |
 | ![A light gray band and a gray dot](../assets/figures/key-step.svg) | An element in the sequence of an intermediate expression |
 | ![An orange band with diagonal hatching](../assets/figures/key-note.svg) | An annotation interval (out of coverage). The answer is not settled in this interval |
 | ![A solid gray outline](../assets/figures/key-cover.svg) | Coverage: the range the table declares as known |
@@ -55,3 +56,13 @@ The figures in the textbooks and the question sets all use one notation. This pa
 - One row per expression, with the coverage outline, the points of the sequence, and the annotation intervals of that expression.
 - Comparing a row with the row below shows how the annotation intervals were transported.
 - The answer is the green inside the dashed outline. No green inside the outline means the answer has no points. Orange inside the outline means the answer carries an annotation.
+
+## Figures that compare two results
+
+![Example of an overlaid figure: on a four-month calendar, the 25th is gray, the day rolled to the preceding business day is filled green, and the day rolled to the following business day is outlined in green](../assets/figures/L2-ch3-months.svg)
+
+- When the conditions differ (the premise, the coverage declaration, or the evaluation range), the rows are split into groups and placed one above the other. The one line that differs between the two heads each group. Both are answers, so both are filled green.
+- When two answers branch from the same intermediate expression at the last step only, they are laid over one calendar. The first answer is filled green; the second answer is outlined in green.
+- A long gray band is one window (a week, for example). A window that continues outside the figure is cut at the edge of the figure.
+- A coverage outline has no side on the edge where the coverage continues outside the figure.
+- When the text at the left of a row is a `# eval:` line, the dashed outline in that row is the evaluation range of that row alone.
